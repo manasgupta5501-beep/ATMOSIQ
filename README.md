@@ -11,6 +11,8 @@
 [![Leaflet](https://img.shields.io/badge/Leaflet-1.9-B5A38A?style=flat-square&logo=leaflet&logoColor=302B25)](https://leafletjs.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2F%20PostGIS-Ready-D6C5AC?style=flat-square&logo=postgresql&logoColor=302B25)](https://postgis.net/)
 
+🚀 Live Demo: [https://atmosiq-platform.vercel.app](https://atmosiq-platform.vercel.app)
+
 **Repository:** [github.com/manasgupta5501-beep/ATMOSIQ](https://github.com/manasgupta5501-beep/ATMOSIQ)  
 **Clone URL:** `https://github.com/manasgupta5501-beep/ATMOSIQ.git`
 
